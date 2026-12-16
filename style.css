@@ -1,0 +1,20 @@
+/* FOTO PROFIL BULAT */
+.profil-bulat {
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 4px solid #1687f8;
+    display: block;
+    margin: 20px auto;
+}
+
+/* GAMBAR DI DALAM LINGKARAN */
+.profil-bulat img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+}
